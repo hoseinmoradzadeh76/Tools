@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'Vazirmatn' !important;
+}
+
+input::placeholder {
+  font-family: 'Vazirmatn' !important;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  input::placeholder {
+    font-size: 14px;
+  }
+}
+
+
+.placeholder-18::placeholder {
+  font-size: 18px;
+  color: #3A3D4D !important;
+  font-weight: 500;
+  font-family: "Vazirmatn";
+}
+
+textarea::placeholder {
+  font-family: 'Vazirmatn' !important;
+  font-size: 16px;
+  font-weight: 500;
+  
+}
+
+* {
+  box-sizing: border-box;
+}

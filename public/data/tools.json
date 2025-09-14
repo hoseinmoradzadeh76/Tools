@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "حقوق",
+    "slug": "1",
+    "popular": false,
+    "lastUsed": "2025-08-08",
+    "icon":"PeoShape0ple"
+  },
+  {
+    "id": 2,
+    "name": "اعداد",
+    "slug": "2",
+    "popular": false,
+    "lastUsed": "2025-08-08",
+    "icon":"Shape0"
+  },
+  {
+    "id": 3,
+    "name": "تبدیل ها",
+    "popular": true,
+    "slug": "3",
+    "lastUsed": "2025-08-10",
+    "icon":"arrow"
+  },
+  {
+    "id": 4,
+    "name": "زنان",
+    "slug": "4",
+    "popular": false,
+    "lastUsed": "2025-08-08",
+    "icon":"People"
+  },
+  {
+    "id": 5,
+    "name": "سلامت",
+    "popular": false,
+    "slug": "5",
+    "lastUsed": "2025-08-08",
+    "icon": "Shape1"
+  },
+  {
+    "id": 6,
+    "name": "ریاضی",
+    "slug": "6",
+    "popular": true,
+    "lastUsed": "2025-08-12",
+    "icon": "MathFormatProfessional"
+  },
+  {
+    "id": 7,
+    "name": "مالی",
+    "slug": "7",
+    "popular": false,
+    "lastUsed": "2025-08-08",
+    "icon": "Shape4"
+  },
+  {
+    "id": 8,
+    "name": "زمان",
+    "popular": false,
+    "slug": "8",
+    "lastUsed": "2025-08-13",
+    "icon": "Clock"
+  },
+  {
+    "id": 9,
+    "name": "فناوری",
+    "slug": "9",
+    "popular": false,
+    "lastUsed": "2025-08-08",
+    "icon": "Shape5"
+  },
+  {
+    "id": 10,
+    "name": "متن",
+    "slug": "10",
+    "popular": false,
+    "lastUsed": "2025-08-08",
+    "icon": "Shape2"
+  },
+  {
+    "id": 11,
+    "name": "بارکد ",
+    "slug": "11",
+    "popular": false,
+    "lastUsed": "2025-08-08",
+    "icon": "QRCode"
+  },
+  {
+    "id": 12,
+    "name": "ازمون ها",
+    "slug": "12",
+    "popular": false,
+    "lastUsed": "2025-08-08",
+    "icon": "Shape3"
+  }
+]
